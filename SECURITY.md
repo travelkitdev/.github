@@ -2,9 +2,10 @@
 
 ## Reporting a Vulnerability or Abuse
 
-If you discover a security issue in any TravelKit repository, a malicious or compromised MCP server listed in the catalog, leaked credentials, or need to submit a takedown request, please report it privately to:
+If you discover a security issue in any TravelKit repository, a malicious or compromised MCP server listed in the catalog, leaked credentials, or need to submit a takedown request, please report it privately through one of these channels:
 
-- **Email:** `hello@travelkit.dev`
+- **GitHub Private Vulnerability Reporting (Preferred for repository bugs):** Use the **Security → Advisories → Report a vulnerability** flow on the relevant `travelkitdev/*` repository.
+- **Security Email:** `security@travelkit.dev` (general fallback: `hello@travelkit.dev`).
 
 Please include:
 
@@ -12,7 +13,7 @@ Please include:
 2. Clear reproduction steps or supporting evidence.
 3. Any suggested remediation.
 
-We aim to acknowledge reports within 48 hours. Please do not publicly disclose active security vulnerabilities before we have had a chance to investigate and mitigate them.
+We aim to acknowledge reports on a best-effort basis within 2 business days. Please do not publicly disclose active security vulnerabilities before we have had a chance to investigate and mitigate them.
 
 ## Security Posture & Verification Policy
 

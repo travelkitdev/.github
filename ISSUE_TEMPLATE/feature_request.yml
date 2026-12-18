@@ -1,0 +1,23 @@
+name: Feature request
+description: Suggest an enhancement to a TravelKit MCP server, mock sandbox, skill, schema, or dataset.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What travel engineering or agent workflow would this improve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the feature, endpoint, tool, schema, or dataset addition you have in mind.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Primary sources (if applicable)
+      description: Link official provider docs, standards, or public specs backing the proposal.

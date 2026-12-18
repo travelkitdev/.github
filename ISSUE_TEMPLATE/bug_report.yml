@@ -1,0 +1,31 @@
+name: Bug report
+description: Report a bug in a TravelKit MCP server, mock sandbox, skill, schema, dataset, or example.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear and concise description of the bug.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      description: Minimal command, payload, or snippet to reproduce the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What you expected to happen instead.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Package version, Node.js version, OS, or MCP client (if relevant).
+      placeholder: "e.g. Node 22.x, macOS, Claude Code"

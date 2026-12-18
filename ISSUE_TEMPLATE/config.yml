@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Catalog submission or correction
+    url: https://github.com/travelkitdev/community/issues/new/choose
+    about: Suggest a new travel MCP server, API, or provider, or report a catalog inaccuracy.
+  - name: Security vulnerability or takedown
+    url: https://github.com/travelkitdev/.github/blob/main/SECURITY.md
+    about: Do not open public issues for security vulnerabilities — report them privately.
+  - name: TravelKit documentation
+    url: https://travelkit.dev/docs
+    about: Browse catalog API docs, schemas, skills, and methodology.

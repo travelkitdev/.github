@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 64" width="320" height="64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#0f766e" />
+  <path d="M15 20h34v6H35v22h-6V26H15v-6z" fill="#ffffff" />
+  <circle cx="46" cy="43" r="5" fill="#5eead4" />
+  <text x="82" y="42" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.8" fill="#f8fafc">TravelKit</text>
+  <text x="214" y="42" font-family="Geist Mono, ui-monospace, SFMono-Regular, monospace" font-size="22" font-weight="500" fill="#5eead4">.dev</text>
+</svg>

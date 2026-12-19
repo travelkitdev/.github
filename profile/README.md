@@ -46,6 +46,10 @@ npx skills add travelkitdev/skills
 
 ### Connect to a hosted MCP server (no API key required)
 
+- **`https://mcp.travelkit.dev/mcp`** — **Unified endpoint** (all 18 tools + all 50 `SKILL.md` resources & prompts in one Streamable HTTP connection)
+
+Or connect to an individual modular endpoint:
+
 - `https://mcp.travelkit.dev/catalog` — TravelKit catalog search & lookup
 - `https://mcp.travelkit.dev/airports` — Airport lookup, Haversine distance & nearby search
 - `https://mcp.travelkit.dev/codes` — ACRISS/SIPP, IATA meal/SSR, cabin & hotel chain decoders
@@ -76,5 +80,5 @@ TravelKit is an independent developer resource. Mock sandboxes and catalog listi
 
 ## Security & Contact
 
-- **Security vulnerabilities or takedown requests:** Report privately to `hello@travelkit.dev` (see [`SECURITY.md`](https://github.com/travelkitdev/.github/blob/main/SECURITY.md)).
+- **Security vulnerabilities or takedown requests:** Report privately to `security@travelkit.dev` or via GitHub Private Vulnerability Reporting (see [`SECURITY.md`](https://github.com/travelkitdev/.github/blob/main/SECURITY.md)).
 - **General inquiries:** `hello@travelkit.dev` · [travelkit.dev/contact](https://travelkit.dev/contact)

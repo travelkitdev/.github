@@ -11,13 +11,14 @@
 <h3 align="center">Everything you need to build agentic travel.</h3>
 
 <p align="center">
-  Open-source travel MCP servers, independent API mock sandboxes, agent skills, normalized JSON schemas, and reference travel datasets — maintained by <a href="https://travelkit.dev"><strong>TravelKit.dev</strong></a>.
+  Open-source travel integration hub &amp; contract-shaped mock sandboxes for AI agents — maintained by <a href="https://travelkit.dev"><strong>TravelKit.dev</strong></a> (<strong>not a booking broker or OTA</strong>).
 </p>
 
 <p align="center">
-  <a href="https://travelkit.dev">Website</a> ·
+  <a href="https://travelkit.dev/tools/mcp-playground"><strong>Live MCP Playground</strong></a> ·
+  <a href="https://travelkit.dev/mock"><strong>9 Mock Sandboxes</strong></a> ·
+  <a href="https://glama.ai/mcp/servers/travelkitdev/mcp">Glama MCP</a> ·
   <a href="https://travelkit.dev/docs">Docs</a> ·
-  <a href="https://travelkit.dev/mock">Mock Sandboxes</a> ·
   <a href="https://travelkit.dev/catalog/v1/index.json">Catalog JSON</a> ·
   <a href="https://travelkit.dev/llms.txt">llms.txt</a>
 </p>
@@ -62,6 +63,7 @@ Or connect to an individual modular endpoint:
 
 ```bash
 npx @travelkit/mock-cli --port 4010
+# -> Listening on http://127.0.0.1:4010 (9 providers: expedia-rapid, duffel, hotelbeds, booking-com, getyourguide, apaleo, airwallex, rail-europe, avis-budget)
 ```
 
 ---
